@@ -36,7 +36,7 @@
 3. 先启动一次游戏，等待 MelonLoader 自动生成 `Mods`、`UserData` 等文件夹后关闭游戏。
 
 ### 2. 安装本 MOD
-1. 下载本仓库中的 **`Release/WickedSharedLoot.dll`**（或在右侧 **发行版 / Releases** 页面下载）。
+1. 下载本仓库中的 **`WickedSharedLoot.dll`**（点开文件后点击“下载”，或在右侧 **发行版 / Releases** 页面下载）。
 2. 将 `WickedSharedLoot.dll` 复制到游戏根目录下的 **`Mods`** 文件夹内：
    ```text
    NoRestForTheWicked/
